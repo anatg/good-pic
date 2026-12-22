@@ -17,3 +17,10 @@ details:last-of-type { border-bottom: 1px solid var(--line); }
 summary { cursor: pointer; font-weight: 650; padding: .9rem 0; }
 .note { background: var(--lime); border-radius: 16px; padding: 1rem 1.25rem; margin: 0; }
 footer { margin-top: 3rem; padding-bottom: 3rem; color: var(--mute); font-size: .95rem; }
+label { display: block; font-weight: 650; margin: 1rem 0 .35rem; }
+label .mute { font-weight: 400; }
+textarea, input[type="email"] { width: 100%; font: inherit; color: inherit; background: #fff; border: 1px solid #8a8574; border-radius: 12px; padding: .7rem .85rem; }
+textarea:focus-visible, input:focus-visible, button:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+button { width: 100%; margin-top: 1.25rem; padding: .9rem; font: inherit; font-weight: 700; color: var(--paper); background: var(--ink); border: 0; border-radius: 14px; cursor: pointer; }
+.trap { display: none; }
+.small { font-size: .9rem; margin-top: .75rem; }

@@ -51,7 +51,17 @@
 <p>No. Good Pic works on your iPhone and never sends your photos to us. The <a href="privacy/">privacy policy</a> has the details.</p>
 </details>
 <h2 id="contact">Contact us</h2>
-<p class="note">We're setting up a feedback form. It will be here before Good Pic launches.</p>
+<p>Found a problem, or have an idea? Send us a note.</p>
+<form action="https://formspree.io/f/mljnorro" method="post">
+<input type="hidden" name="_subject" value="Good Pic feedback">
+<label for="message">Your message</label>
+<textarea id="message" name="message" rows="6" maxlength="5000" required></textarea>
+<label for="email">Your email <span class="mute">(optional, if you'd like a reply)</span></label>
+<input id="email" type="email" name="email" autocomplete="email">
+<div class="trap" aria-hidden="true"><label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+<button type="submit">Send</button>
+<p class="mute small">Sent through Formspree. See our <a href="privacy/#contact-us">privacy policy</a>.</p>
+</form>
 </main>
 <footer>Good Pic for iPhone</footer>
 </body>
